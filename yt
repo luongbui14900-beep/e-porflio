@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn tập Tiếng Anh 1 – Cao đẳng</title>
+<meta name="claude:search" content="Trang ôn tập trắc nghiệm Tiếng Anh 1 hệ Cao đẳng, chia theo Unit 1–4: từ vựng, ngữ pháp và sắp xếp từ thành câu. Chọn đáp án để xem đúng sai ngay, xem lại các câu làm sai. Giống một bộ đề luyện thi cuối học phần.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f2f5fa;--sur:#fff;--ink:#16213a;--mut:#5d6a85;--line:#d5dcea;--acc:#2f5bea;--accs:#e6ecff;--ok:#17803f;--oks:#ddf3e5;--no:#c2362f;--nos:#fbe3e1;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1524;--sur:#172036;--ink:#e8edf8;--mut:#9aa8c6;--line:#2a3555;--acc:#7a9bff;--accs:#1d2a52;--ok:#5fd08a;--oks:#14341f;--no:#ff8a82;--nos:#3d1b1b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1524;--sur:#172036;--ink:#e8edf8;--mut:#9aa8c6;--line:#2a3555;--acc:#7a9bff;--accs:#1d2a52;--ok:#5fd08a;--oks:#14341f;--no:#ff8a82;--nos:#3d1b1b;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 110px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sur);z-index:10}
+header{background:var(--sur);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:9}
+.in{max-width:860px;margin:0 auto;padding:0 16px}
+h1{font-size:1.35rem;line-height:1.25;margin:0;padding-top:14px;font-weight:700}
+.sub{color:var(--mut);font-size:.85rem;margin:2px 0 10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+.tabs button{flex:none;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:.88rem;padding:5px 13px;border-radius:99px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.stat{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:.85rem;color:var(--mut);padding-bottom:10px}
+.bar{flex:1;min-width:120px;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .25s}
+.stat b{color:var(--ink)}
+.rs{border:0;background:none;color:var(--acc);font:inherit;font-size:.85rem;cursor:pointer;padding:0;text-decoration:underline}
+main{max-width:860px;margin:0 auto;padding:8px 16px 60px}
+h2{font-size:1.05rem;margin:30px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+ol{list-style:none;margin:0;padding:0}
+li.q,li.w{position:relative;padding:16px 0 16px 38px;border-bottom:1px solid var(--line)}
+li::before{content:attr(data-n);position:absolute;left:0;top:16px;width:28px;text-align:right;color:var(--mut);font-weight:700;font-size:.9rem}
+.qt{margin-bottom:10px;font-weight:500}
+.bl{display:inline-block;width:3.2em;border-bottom:2px solid var(--ink);margin:0 .15em}
+.os{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.o{display:flex;gap:9px;align-items:baseline;text-align:left;border:1.5px solid var(--line);background:var(--sur);color:var(--ink);font:inherit;font-size:.93rem;padding:9px 12px;border-radius:8px;cursor:pointer}
+.o b{color:var(--mut);font-weight:700}
+.o:hover:not(:disabled){border-color:var(--acc);background:var(--accs)}
+.o:disabled{cursor:default}
+.o.ok{border-color:var(--ok);background:var(--oks)}
+.o.no{border-color:var(--no);background:var(--nos)}
+.o.ok b{color:var(--ok)}.o.no b{color:var(--no)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.line{min-height:50px;border:1.5px dashed var(--line);border-radius:8px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--sur)}
+.line.ok{border:1.5px solid var(--ok);background:var(--oks)}.line.no{border:1.5px solid var(--no);background:var(--nos)}
+.hint{color:var(--mut);font-size:.88rem;padding-left:4px}
+.pool{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.ch{border:1.5px solid var(--line);background:var(--sur);color:var(--ink);font:inherit;font-size:.93rem;padding:5px 11px;border-radius:7px;cursor:pointer}
+.line .ch{border-color:var(--acc);background:var(--accs)}
+.pool .ch:hover{border-color:var(--acc)}
+.wa{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.92rem}
+.b{border:0;background:var(--acc);color:#fff;font:inherit;font-size:.88rem;padding:6px 14px;border-radius:7px;cursor:pointer}
+.b.ghost{background:none;color:var(--acc);border:1.5px solid var(--acc)}
+.g{color:var(--ok);font-weight:700}
+.sec{font-size:.8rem;color:var(--mut);margin-top:4px}
+.empty{color:var(--mut);padding:40px 0;text-align:center}
+@media(max-width:560px){.os{grid-template-columns:1fr}h1{font-size:1.15rem}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Tiếng Anh 1 – Ôn tập cuối học phần</h1>
+<p class="sub" id="sub"></p>
+<div class="tabs" id="tabs" role="group" aria-label="Chọn phần ôn tập"></div>
+<div class="stat"><span>Đã làm <b id="n1">0</b>/<b id="n2">0</b></span><span>Đúng <b id="n3">0</b></span><span>Viết đúng <b id="n4">0</b>/<b id="n5">0</b></span><div class="bar"><i id="pb" style="width:0"></i></div><button class="rs" id="rs">Làm lại từ đầu</button></div>
+</div></header>
+<main id="root"></main>
+<script>
+const D=[
+["1a","Unit 1 – Từ vựng: Thành viên gia đình",[
+"My brother or sister’s daughter is my __________.~niece~aunt~cousin~brother~0",
+"My grandmother or grandfather’s father is my __________.~father~grandfather~great-grandfather~cousin~2",
+"My uncle’s son or daughter is my __________.~brother~aunt~nephew~cousin~3",
+"I like to go out with Bob – my __________. She is my uncle’s daughter.~aunt~sister~cousin~granddaughter~2",
+"My husband or wife’s mother is my __________.~brother~mother-in-law~nephew~cousin~1",
+"My father’s father is my __________.~father~grandfather~great-grandfather~cousin~1",
+"My __________ are my father and mother.~parents~cousin~uncle~grandfather~0",
+"They have two children. Their son is six and their __________ is eight.~sister~mother~daughter~brother~2"]],
+["1b","Unit 1 – Từ vựng: Nghề nghiệp",[
+"Where does a waiter work?~in a hospital~in a restaurant~in a factory~in a school~1",
+"Where does a shop assistant work?~in a hospital~in a restaurant~in a factory~in a shop~3",
+"__________ repairs and maintains vehicle engines such as cars, motorbikes and other machinery.~A cashier~A tutor~A shipper~A mechanic~3",
+"__________ is a private teacher who teaches a single student or a very small group.~A cashier~A tutor~A shipper~A mechanic~1"]],
+["1c","Unit 1 – Ngữ pháp: Present simple",[
+"__________ you often do your homework in the evening?~Do~Can~Are~Should~0",
+"Our parents __________ on their vacation.~are~is~am~was~0",
+"The water __________ in the bottle.~is~are~do~does~0",
+"Sorry, Lisa __________ here at the moment.~isn’t~aren’t~not~don’t~0",
+"I __________ pizza very much.~likes~am like~is like~like~3",
+"They always __________ their lunch in the school lunchroom.~are eat~eat~not eat~eats~1"]],
+["1d","Unit 1 – Ngữ pháp: Possessive pronouns",[
+"Frank has two dogs. __________ dogs are old.~His~Its~their~my~0",
+"Peter is __________.~Jean of husband~husband’s Jean~Jean’s husband~Jean husband~2",
+"Peter and I have new mobile phones. __________ mobile phones are quite expensive.~their~our~my~his~1",
+"Dave and Daniel have a new English teacher. __________ teacher is very funny.~Your~Their~His~Our~1",
+"Tom lives with __________ parents in Paris.~his~their~theirs~them~0",
+"My dad and my mom have new jobs. __________ jobs are both doctors.~They~Their~They’re~My parents~1",
+"Billy has a camera. __________ camera is very modern.~Your~Their~His~Her~2",
+"Amy has a lot of friends. __________ friends are from many countries.~Your~Their~His~Her~3"]],
+["1e","Unit 1 – Ngữ pháp: This / That / These / Those",[
+"__________ boys that you see in the picture are my sons.~That~It~Those~He~2",
+"Are __________ your shoes?~this~these~that~them~1",
+"__________ are my pencils.~This~There~These~That~2",
+"__________ are my trousers.~This~These~That~It~1",
+"Look at __________ newspaper here.~This~These~That~It~0",
+"This is my mobile phone and __________ is your mobile phone, over there, on the shelf.~This~These~That~Those~2"]],
+["2a","Unit 2 – Từ vựng: Thể thao và hoạt động rảnh rỗi",[
+"I like to __________ basketball but I don’t like to walk the dog.~play~do~go~plays~0",
+"What do you like __________ in your free time?~to do~did~does~to doing~0",
+"My uncle and I usually __________ fishing at the weekends.~go~play~do~can~0",
+"Sue always __________ for a walk in the morning.~takes~makes~goes~does~2",
+"My uncle and I usually __________ judo at the weekends.~go~play~do~can~2",
+"I like __________ swimming, but I don’t like __________ the dog.~To go / to walk~to go / walk~go / walk~going / walk~0",
+"I don’t like to __________ in the gym, I prefer going for a walk.~go~have~meet~exercise~3",
+"I like __________ swimming, but I don’t like __________ the dog.~To go / to walk~to go / walk~go / walk~going / walk~0"]],
+["2b","Unit 2 – Ngữ pháp: Can / Can’t",[
+"__________ you climb trees?~Can~Have~cans~did~0",
+"A: Can Jean stay for the weekend?¶B: __________~Sorry, I can’t.~Yes, but ask her parents first.~Yes, I can.~No, it’s cold here.~1",
+"I can swim but I __________ play basketball.~can’t~could~can~do~0",
+"I can have a pizza, but I __________ have an ice cream.~can’t~could~can~do~0",
+"A: Can I borrow your camera?¶B: __________~Sorry, I don’t have a computer.~Sorry, not now. I’m taking photos.~Yes, but ask her parents first.~No, it’s hot in here.~1",
+"A: What can you do?¶B: __________~Yes, I can.~No, I can’t.~I can swim.~I can to swim.~2",
+"Choose the correct sentence.~Dan can swim but he can’t do judo. He likes listen to music but he doesn’t like sing.~Dan can to swim but he can’t to do judo. He likes to listen to music but he doesn’t like to sing.~Dan can swim but he can’t do judo. He likes to listen to music but he doesn’t like to sing.~Dan can swims but he can’t does judo. He likes to listen to music but he doesn’t like to sing.~2",
+"A: Can I have a cup of tea, please?¶B: __________~Yes, thanks~Yes, please~Yes, I can~Yes, here you are.~3",
+"A: When can I come to see you?¶B: __________~Yes, I’d like that.~At the weekend.~Yes, I see you then.~At school.~1",
+"Sorry, I __________ come to the party. I am really busy.~can’t~could~can~do~0"]],
+["2c","Unit 2 – Ngữ pháp: Adverbs of frequency",[
+"My brother __________ tennis on Monday morning.~always play~never plays~plays never~not always plays~1",
+"We meet at the cinema __________.~never~twice a month~often~usually~1",
+"My mom __________.~rarely checks my homework~checks rarely my homework~checks my homework rarely~rarely checks homework my~0",
+"My sister __________ the bus because she gets up late.~often misses~misses often~is often misses~is misses often~0",
+"My sister __________ late for school.~is never~never is~is not never~never is not~0",
+"They __________ camping.~go sometimes~sometimes go~sometimes going~sometimes goes~1",
+"My father likes coffee so much. He drinks coffee every day. He __________ drinks coffee after breakfast.~never~sometimes~always~one a day~2",
+"The flowers __________ watered by Bob every morning.~are usually~usually are~usually is~is usually~0",
+"My sister __________ to the sports centre on Sunday morning.~always go~always goes~goes always~not always goes~1",
+"Tom __________ eats fast food because it isn’t good for his health.~never~twice a month~often~usually~0"]],
+["2d","Unit 2 – Ngữ pháp: How often?",[
+"How often do you play tennis?~I like to play tennis.~I play tennis every afternoon after school.~I play tennis with my friends.~I play tennis in our school yard.~1",
+"How __________ do you go swimming, Janet? – Every Sunday.~much~many~often~old~2",
+"A: How often do you surf the Internet?¶B: __________~Because I don’t have free time.~My hobby is surfing the Net.~Yes, I practice my hobby.~Every evening.~3",
+"A: “__________ do you exercise in the gym?”¶B: “Once a week.”~What time~How much time~How often~When~2"]],
+["3a","Unit 3 – Từ vựng: Địa điểm trong thành phố",[
+"You can buy popcorn and watch interesting movies shown on big screens in a __________.~cinema~bank~park~library~0",
+"You can buy single or return tickets at a __________.~cinema~train station~restaurant~library~1",
+"You can have a cup of coffee or a piece of cake at a __________.~cinema~train station~restaurant~library~2",
+"You can buy stamps and send letters in a __________.~cinema~post office~hospital~library~1",
+"Vincom Plaza is a modern __________ in our city.~shopping mall~train station~restaurant~park~0",
+"You can borrow books and newspapers in a __________.~cinema~train station~restaurant~library~3",
+"You can borrow books at a __________.~supermarket~library~restaurant~bank~1",
+"You can have dinner and stay overnight at a __________.~hotel~library~restaurant~bank~0",
+"You can __________ at a shopping mall.~go shopping~play games~do judo~buy tickets~0",
+"A: “Where can we have a meal and a party with all our friends?”¶B: “There’s a __________ down the street.”~theatre~park~restaurant~minimart~2"]],
+["3b","Unit 3 – Từ vựng: Tính từ miêu tả nơi chốn",[
+"Hospitals are always very __________. They’re not dirty.~noisy~small~clean~dark~2",
+"There’s nothing to do in that shopping mall. It’s very __________.~modern~boring~clean~new~1",
+"The park near my house is very __________. It has lots of flowers and trees.~modern~boring~beautiful~dark~2",
+"My bedroom is too __________, so my mother asked me to pick up my toys.~noisy~messy~clean~traditional~1",
+"Our living room has many large windows, so it’s very __________ especially in the morning.~quiet~messy~bright~noisy~2"]],
+["3c","Unit 3 – Từ vựng: Đồ vật trong nhà",[
+"You can find a __________ in the living room.~bed~sofa~washbasin~toilet~1",
+"You can find a __________ in the kitchen.~fridge~bed~cushion~bookcase~0",
+"You sleep in your __________.~bathroom~bedroom~kitchen~garage~1",
+"You keep your books on a __________.~bookcase~fridge~washbasin~cooker~0",
+"You wash your hands in a __________.~desk~fridge~washbasin~sofa~2"]],
+["3d","Unit 3 – Ngữ pháp: There is / There are + giới từ chỉ nơi chốn",[
+"A: Is there any pizza in the fridge?¶B: __________~Yes, there are.~Yes, there was~Yes, there is.~No, there aren’t.~2",
+"A: Are there any apples in the fridge?¶B: __________~Yes, there are.~Yes, there was~Yes, there is.~Yes, there aren’t.~0",
+"A: __________¶B: It’s on the table behind the door.~What is the computer?~Where is the computer?~Is there a computer?~Is that a computer?~1",
+"I always keep some money __________ my bag in case of emergencies.~on~in~under~behind~1",
+"The dog is sleeping __________ the rug.~on~in~under~at~0"]],
+["4a","Unit 4 – Từ vựng: Đồ ăn và thức uống",[
+"My baby brother is just five months old. He drinks __________ all day.~milk~coffee~tea~juice~0",
+"This vegetable is long and orange. Rabbits like eating it a lot. It’s a __________.~watermelon~orange~carrot~cherry~2",
+"__________ are my favorite fruits.~Cherries~Rice~Meat~Sausages~0",
+"People often give their lovers __________ on Valentine’s Day.~chocolate~orange~carrot~chicken~0",
+"I always have my __________ at 6 p.m.~breakfast~lunch~dinner~diary~2"]],
+["4b","Unit 4 – Ngữ pháp: How much / How many / a little / a few",[
+"Nick: How __________ apples do you want?¶Paul: Just __________, please.~many / a little~much / a little~many / a few~much / a few~2",
+"How __________ chocolate do you have?~much~many~some~any~0",
+"A: How many sandwiches do you want?¶B: Just __________.~a little~a few~much~any~1",
+"A: Where __________ my orange juice?¶B: It’s in the fridge.~is~are~do~does~0",
+"A: How __________ money do you have?¶B: Not __________.~many / a little~much / a little~many / many~much / much~3",
+"A: How __________ sandwiches do you want?¶B: Just __________.~many / a little~much / a little~many / a few~much / a few~2"]],
+["4c","Unit 4 – Ngữ pháp: Should / Shouldn’t",[
+"You __________ go to that coffee shop. The service is so slow.~can~can’t~should~shouldn’t~3",
+"A: My sister has a bad leg.¶B: __________~She should do more exercise.~She shouldn’t go running.~She shouldn’t go to the doctor.~She should go to the dentist’s.~1",
+"You __________ stop smoking.~should~should to~shouldn’t~shouldn’t to~0",
+"Those children __________ be at school.~they should~should to~should~shouldn’t to~2",
+"Children __________ sit in the sun all day. It is not good for their health.~should~can~shouldn’t~shouldn’t to~2",
+"Students __________ study their lessons and do their homework on time.~should to~should~shouldn’t~shouldn’t to~1",
+"She’s always tired. She __________ to bed late every night.~should go~should going~shouldn’t go~shouldn’t going~2",
+"You __________ drink a lot of water every day.~should~have~shouldn’t~shouldn’t to~0"]],
+["4d","Unit 4 – Ngữ pháp: Would like",[
+"Would you like __________ some milk tea?~to drink~drinking~to drinking~are drinking~0",
+"How __________ your meal?~would you like~you would like~would like you~do you would like~0",
+"A: “Would you like to go dancing with me?”¶B: “__________”~Yes, I’d love to.~Yes, I like.~Yes, I would.~Yes, I go dancing with you.~0",
+"Where would you like __________ in your free time?~to go shopping~to shopping~shopping to~shop to go~0",
+"A: Would you like __________ with him?¶B: Sure.~have dinner~to have dinner~having dinner~had dinner~1",
+"I’m tired. I’d like __________ down.~to sit~sitting~sit~to sitting~0",
+"I’d like __________ a doctor in the future.~be~am~to be~do~2",
+"A: __________ would you like to drink?¶B: Some orange juice, please.~How~When~What~How many~2"]]
+];
+const WD=["There is a sofa in front of the window.","They often visit their grandparents at weekend.","There is a new shopping mall in the city.","Your parents often visit you every Sunday.","You shouldn’t drink too much coffee every day.","I can’t see because I can’t find my glasses.","There aren’t enough chairs for everyone.","You should eat breakfast before going to school.","Our teacher can speak three different languages.","She usually takes the bus to work in winter.","My sister goes shopping with her friend on Saturday afternoons.","You should take an umbrella because it’s raining.","They can’t come to the party tonight because they are busy.","We usually have breakfast in the morning.","I can try to help you with your homework.","You shouldn’t spend too much time playing games.","John can play the guitar and sing at the same time.","How often does your father go jogging in the evening?","There are some beautiful buildings in this town.","My mother doesn’t cook dinner at night.","We should take a taxi because the bus is late.","Can you help your friends with their homework?"];
+const F=[["all","Tất cả"],["1","Unit 1"],["2","Unit 2"],["3","Unit 3"],["4","Unit 4"],["w","Sắp xếp câu"],["x","Câu làm sai"]];
+const Q=[];D.forEach((d,si)=>d[2].forEach((r,qi)=>{const p=r.split("~");Q.push({s:si,n:qi+1,t:p[0],o:p.slice(1,5),a:+p[5],k:si+"-"+qi})}));
+let ans={},W=[],flt="all";
+const $=s=>document.querySelector(s),root=$("#root");
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const fmt=s=>esc(s).replace(/_{3,}/g,'<i class="bl"></i>').replace(/¶/g,"<br>");
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function init(){ans={};W=WD.map(s=>({all:shuf(s.split(" ").map((w,i)=>({w,id:i}))),built:[],res:null}))}
+function qh(q){const c=ans[q.k],d=c!==undefined;
+return `<li class="q" data-n="${q.n}"><div class="qt">${fmt(q.t)}</div><div class="os">${q.o.map((o,i)=>`<button class="o${d?(i==q.a?" ok":i==c?" no":""):""}" data-k="${q.k}" data-i="${i}"${d?" disabled":""}><b>${"ABCD"[i]}</b><span>${esc(o)}</span></button>`).join("")}</div></li>`}
+function wh(i){const x=W[i],by=id=>x.all.find(t=>t.id==id);
+const pool=x.all.filter(t=>!x.built.includes(t.id));
+return `<li class="w" data-n="${i+1}"><div class="line${x.res===true?" ok":x.res===false?" no":""}">${x.built.map(id=>`<button class="ch" data-r="${i}:${id}">${esc(by(id).w)}</button>`).join("")||'<span class="hint">Chạm vào các từ bên dưới để ghép thành câu</span>'}</div>
+<div class="pool">${pool.map(t=>`<button class="ch" data-p="${i}:${t.id}">${esc(t.w)}</button>`).join("")}</div>
+<div class="wa"><button class="b" data-c="${i}"${x.built.length?"":" disabled"}>Kiểm tra</button><button class="b ghost" data-z="${i}">Xếp lại</button>${x.res===false?`<span>Đáp án: <b>${esc(WD[i])}</b></span>`:x.res?'<span class="g">Chính xác!</span>':""}</div></li>`}
+function render(){
+let h="";
+D.forEach((d,si)=>{const u=d[0][0];if(flt=="w"||(flt!="all"&&flt!="x"&&flt!=u))return;
+const qs=Q.filter(q=>q.s==si&&(flt!="x"||(ans[q.k]!==undefined&&ans[q.k]!=q.a)));
+if(qs.length)h+=`<h2>${d[1]}</h2><ol>${qs.map(qh).join("")}</ol>`});
+if(flt=="all"||flt=="w")h+=`<h2>Viết – Sắp xếp các từ thành câu hoàn chỉnh</h2><ol>${WD.map((_,i)=>wh(i)).join("")}</ol>`;
+if(!h)h='<p class="empty">Chưa có câu nào làm sai. Hãy làm bài ở các phần khác, các câu sai sẽ hiện ở đây để bạn xem lại.</p>';
+root.innerHTML=h;
+const done=Q.filter(q=>ans[q.k]!==undefined),ok=done.filter(q=>ans[q.k]==q.a).length;
+$("#n1").textContent=done.length;$("#n2").textContent=Q.length;$("#n3").textContent=ok;
+$("#n4").textContent=W.filter(x=>x.res===true).length;$("#n5").textContent=WD.length;
+$("#pb").style.width=(done.length/Q.length*100)+"%";
+$("#tabs").innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]==flt}">${f[1]}${f[0]=="x"?" ("+(done.length-ok)+")":""}</button>`).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+if(d.f){flt=d.f;render();scrollTo(0,0);return}
+if(b.id=="rs"){init();render();return}
+if(d.k){ans[d.k]=+d.i}
+else if(d.p){const[i,id]=d.p.split(":");W[i].built.push(+id);W[i].res=null}
+else if(d.r){const[i,id]=d.r.split(":");W[i].built=W[i].built.filter(x=>x!=id);W[i].res=null}
+else if(d.c!==undefined){const x=W[d.c];const by=id=>x.all.find(t=>t.id==id).w;
+const n=s=>s.replace(/’/g,"'").toLowerCase().trim();
+x.res=n(x.built.map(by).join(" "))==n(WD[d.c])}
+else if(d.z!==undefined){W[d.z].built=[];W[d.z].res=null}
+else return;
+render()});
+$("#sub").textContent="Hệ Cao đẳng · Đề cương 2025–2026 · "+Q.length+" câu trắc nghiệm + "+WD.length+" câu sắp xếp từ";
+init();render();
+</script>
+</body>
+</html>
